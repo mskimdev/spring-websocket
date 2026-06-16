@@ -1,0 +1,10 @@
+INSERT INTO polling_chat_tb (message, sender) VALUES ('안녕하세요!', '홍길동');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('반갑습니다~', '김철수');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('오늘 날씨 좋네요', '이영희');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('점심 뭐 먹을까요?', '홍길동');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('저는 삼겹살 먹고 싶어요', '김철수');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('저도요! 같이 가요', '이영희');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('내일 회의 몇 시에요?', '홍길동');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('오전 10시입니다', '김철수');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('알겠습니다. 준비해올게요', '이영희');
+INSERT INTO polling_chat_tb (message, sender) VALUES ('다들 수고하세요!', '홍길동');
