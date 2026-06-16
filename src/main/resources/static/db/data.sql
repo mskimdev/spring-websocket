@@ -8,3 +8,14 @@ INSERT INTO polling_chat_tb (message, sender) VALUES ('내일 회의 몇 시에�
 INSERT INTO polling_chat_tb (message, sender) VALUES ('오전 10시입니다', '김철수');
 INSERT INTO polling_chat_tb (message, sender) VALUES ('알겠습니다. 준비해올게요', '이영희');
 INSERT INTO polling_chat_tb (message, sender) VALUES ('다들 수고하세요!', '홍길동');
+
+INSERT INTO sse_chat_tb (message, sender) VALUES ('SSE 연결 테스트입니다!', '홍길동');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('실시간으로 메시지가 오네요', '김철수');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('Server-Sent Events 정말 편리하네요', '이영희');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('폴링보다 효율적인 것 같아요', '홍길동');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('서버에서 클라이언트로 단방향이죠?', '김철수');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('맞아요, 서버 push 방식이에요', '이영희');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('웹소켓과 차이가 뭔가요?', '홍길동');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('웹소켓은 양방향, SSE는 단방향입니다', '김철수');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('알림 기능 구현에 딱 맞겠네요', '이영희');
+INSERT INTO sse_chat_tb (message, sender) VALUES ('오늘도 열심히 공부해요!', '홍길동');
